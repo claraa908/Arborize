@@ -20,6 +20,15 @@ O sistema tem o propósito de auxiliar a AMMA na divulgação de seus projetos e
 | **Frontend** | <img src="https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D" alt="Vue.js"/> <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/> | Interface interativa e consumo da API |
 | **Mapeamento Web** | <img src="https://img.shields.io/badge/MapLibre_GL_JS-FF5722.svg?style=flat&logo=maestro&logoColor=white" alt="MapLibre"/> | Renderização georreferenciada de mapas e áreas de plantio |
 
+### 🚀 Deploy
+**Link de acesso:** [arborize.vercel.app](https://arborize.vercel.app)
+
+| Camada | Plataforma | Finalidade |
+| :--- | :--- | :--- |
+| **Frontend** | <img src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" alt="Vercel"/> | Hospedagem da interface web (SPA) |
+| **Backend** | <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black" alt="Render"/> | Hospedagem da API REST via Docker |
+| **Banco & Storage** | <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase"/> | Banco de dados PostgreSQL e Object Storage (S3) |
+
 ### Link do Figma:
 https://www.figma.com/design/CpatSsboKRabdzBzyetI3b/Arborize?node-id=0-1&p=f&t=nnnVTwkizXyJFbRU-0
 
