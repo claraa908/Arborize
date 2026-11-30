@@ -2,7 +2,7 @@
 
 ## 1. Navegação e páginas do gestor IFCE
 
-- [x] 1.1 Atualizar o destino pós-login e a guarda de rotas para `ROLE_GESTOR_IFCE`; verificar que o login abre Equipe do IFCE, que todas as rotas públicas existentes são acessíveis e que rotas privadas/admin redirecionam.
+- [x,,0]0, 1.1 Atualizar o destino pós-login e a guarda de rotas para `ROLE_GESTOR_IFCE`; verificar que o login abre Equipe do IFCE, que todas as rotas públicas existentes são acessíveis e que rotas privadas/admin redirecionam.
 - [x] 1.2 Filtrar o menu lateral para Viveiro e Equipe, preservar a navegação pública integral e manter no cabeçalho autenticado home, equipe, perfil e saída; verificar desktop/móvel e controles dos demais papéis.
 - [x] 1.3 Cobrir perfil próprio, rotas públicas permitidas e tentativas de rotas privadas/admin não permitidas em testes de navegação para o gestor.
 
