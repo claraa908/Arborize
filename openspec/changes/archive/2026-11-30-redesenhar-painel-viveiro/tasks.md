@@ -12,6 +12,6 @@
 
 ## 3. Verificação integrada
 
-- [ ] 3.1 Executar testes unitários, verificação de tipos e build do frontend, além dos testes do backend; conferir estados de carregamento, erro e catálogo vazio, indicadores sem dados como `—`, leitura do estoque existente e ausência de regressão nos demais campos da espécie.
+- [x] 3.1 Executar testes unitários, verificação de tipos e build do frontend, além dos testes do backend; conferir estados de carregamento, erro e catálogo vazio, indicadores sem dados como `—`, leitura do estoque existente e ausência de regressão nos demais campos da espécie.
 
-> Validação pendente: `npm.cmd run type-check` ainda aponta erros em `BibliotecaDetalhesView.vue` (linhas 53–54) e `BibliotecaFormView.vue` (linha 95), fora dos arquivos desta mudança.
+> Validação concluída na `main`: `vue-tsc --build`, `vite build`, testes unitários do viveiro e `mvnw test` (370 testes) passaram sem erros.
